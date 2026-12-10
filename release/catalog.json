@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "channel": "release",
+  "published": "2026-12-08T14:20:34Z",
+  "firmware": {
+    "version": "0.2.0",
+    "build": 103,
+    "size": 1842192,
+    "md5": "2fc4bfcb8217157e85a0aee9e01dd701",
+    "file": "firmware-103.bin",
+    "commit": "d94b7dd"
+  },
+  "themes": [
+    {
+      "id": "unicorns",
+      "version": 6,
+      "size": 2433317,
+      "sha256": "aa68d15067d0bc5fb00d4337c3a72888c2a0b468c1cc1509efac49952bbb5ee6",
+      "source": "418a53f4d675c263811c0343a2aa3a3cc5675120010be20b608f05db98e7cbd3",
+      "name": {
+        "de": "Einhörner",
+        "en": "Unicorns"
+      },
+      "file": "themes/unicorns-6.tpkg"
+    }
+  ]
+}

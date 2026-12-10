@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "channel": "beta",
+  "published": "2026-12-10T10:35:53Z",
+  "firmware": {
+    "version": "0.2.0",
+    "build": 130,
+    "size": 1961088,
+    "md5": "b915fd64aeeb8f96655135170536d7d8",
+    "file": "firmware-130.bin",
+    "commit": "c5d640c"
+  },
+  "themes": [
+    {
+      "id": "demo",
+      "version": 9,
+      "size": 150891,
+      "sha256": "f6fe8da23363bac61f0b067e7ae68158e638daa7fdb4b577fba6770160f8eeb3",
+      "source": "39ea2aa44233c98cdb49c03dfc1cec9c59b9eedd5dbdb6554c558be5612b7afb",
+      "name": {
+        "de": "Keimgarten",
+        "en": "Sprout Garden"
+      },
+      "file": "themes/demo-9.tpkg"
+    },
+    {
+      "id": "pokemon",
+      "version": 5,
+      "size": 535422,
+      "sha256": "ff1d186ec6a28e02e881c6a3d59b7a5000b14d28d28f744c616f5d1d1a022189",
+      "source": "453150f43fb27a4e54d42196480818006a1e4a5789abed4d85274200d66ba8a0",
+      "name": {
+        "de": "Pokemon",
+        "en": "Pokemon"
+      },
+      "file": "themes/pokemon-5.tpkg"
+    },
+    {
+      "id": "unicorns",
+      "version": 8,
+      "size": 2648116,
+      "sha256": "55b01a90ef598a31ee0dcb54ddcb4717fbb741c4457916ce2e52e846d2f28cbb",
+      "source": "513de6a0975fc297a90f2d3e46f4c16cc4bb4936159a5cd72a42cc13360853a6",
+      "name": {
+        "de": "Einhörner",
+        "en": "Unicorns"
+      },
+      "file": "themes/unicorns-8.tpkg"
+    }
+  ]
+}
