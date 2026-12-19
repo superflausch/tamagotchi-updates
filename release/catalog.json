@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "channel": "release",
+  "published": "2026-12-19T22:10:47Z",
+  "firmware": {
+    "version": "0.7.0",
+    "build": 170,
+    "size": 1948160,
+    "md5": "91fd6755b12c0c5012fa07bba215eb89",
+    "file": "firmware-170.bin",
+    "commit": "d280770"
+  },
+  "themes": [
+    {
+      "id": "pokemon",
+      "version": 13,
+      "size": 1175350,
+      "sha256": "740b3bd18eb9e0b92060f43aec3f8414a4be42a7f3999310cfa64ba0ffc63e9c",
+      "source": "976a0a9af562fc6348d74fe4c0a5579e76150d99ed6a84b7e2398c183c615fdd",
+      "name": {
+        "de": "Pokemon",
+        "en": "Pokemon"
+      },
+      "file": "themes/pokemon-13.tpkg"
+    },
+    {
+      "id": "unicorns",
+      "version": 15,
+      "size": 4559303,
+      "sha256": "39518613c36066c0d2d029df1b8a60d0f1d502e99ad6313fcaf6aab3df434194",
+      "source": "fbd571fd642bb0b11bbed093f79d75c9b494cee1ccfaaaf448964bfe9a9dba49",
+      "name": {
+        "de": "Einhörner",
+        "en": "Unicorns"
+      },
+      "file": "themes/unicorns-15.tpkg"
+    }
+  ]
+}
