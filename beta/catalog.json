@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "channel": "beta",
+  "published": "2026-12-25T10:45:15Z",
+  "firmware": {
+    "version": "0.11.1",
+    "build": 182,
+    "size": 1953936,
+    "md5": "1ec1ea5cf9ba1a01bdc498be2c399475",
+    "file": "firmware-182.bin",
+    "commit": "c7e8fa94"
+  },
+  "themes": [
+    {
+      "id": "demo",
+      "version": 14,
+      "size": 151056,
+      "sha256": "00229fa2352513def9ee6d66ab05f087e1177cf5166de21158bd354eaff0c273",
+      "source": "3333f53a9962e2333bdc4509e79ef94b38b73e7f3f4323c6cbdd079f43626013",
+      "name": {
+        "de": "Keimgarten",
+        "en": "Sprout Garden"
+      },
+      "file": "themes/demo-14.tpkg"
+    },
+    {
+      "id": "pokemon",
+      "version": 16,
+      "size": 1593529,
+      "sha256": "6eab1ff30040c4130849622752d769c93288bfe1bfc1d9bff6917f613bb0c03b",
+      "source": "a924a174d2f853816f7fb8bdc6e571aa5f99269331f24ec78f5078967a1f54e2",
+      "name": {
+        "de": "Pokemon",
+        "en": "Pokemon"
+      },
+      "file": "themes/pokemon-16.tpkg"
+    },
+    {
+      "id": "sanrio",
+      "version": 8,
+      "size": 8842083,
+      "sha256": "e20da0b6337034dda6db7f6251b10d5ce24cf1a821dbbe9fae8767fbabfdfc98",
+      "source": "ac2e6df7d554fc9f2988dd3ee281386a378175a7e15b74f8169b8876e009aa41",
+      "name": {
+        "de": "Sanrio",
+        "en": "Sanrio"
+      },
+      "file": "themes/sanrio-8.tpkg"
+    },
+    {
+      "id": "unicorns",
+      "version": 16,
+      "size": 4574505,
+      "sha256": "8a67659ab67a5f85704141a2cf0ebb617db2cd6e3b3b4cc9338f61ce41e495b3",
+      "source": "faaf720e69f02da7464fd434481dfc23d9959649528c97b71e2187c2d4d13218",
+      "name": {
+        "de": "Einhörner",
+        "en": "Unicorns"
+      },
+      "file": "themes/unicorns-16.tpkg"
+    }
+  ]
+}
